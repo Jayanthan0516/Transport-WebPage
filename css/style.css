@@ -1,0 +1,47 @@
+.container{
+    font-family: 'Popins';
+}
+.head-img-right{
+    width: 200px;
+}
+.head-services{
+    background-image: url('/img/banner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+} 
+.text-highlight{
+    color:#fca12a;
+}
+.img-fluid{
+    height:100px;
+}
+.img-fluid-1{
+    height: 60px;
+}
+.underline {
+  width: 100px;
+  height: 3px;
+  background-color: #fca12a;
+}
+.service-img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+}
+.services-section {
+  background-color: #f8f9fa;
+}
+.contact-banner{
+    background-color: #fca12a;
+}
+.contact-email{
+    background-color: #fca12a;
+    border-radius: 20px;
+}
+.contact-email::placeholder{
+    color: #f8f9fa;
+}
+.head-contact{
+    background-color: #fca12a;
+}

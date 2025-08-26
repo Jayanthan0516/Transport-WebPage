@@ -1,0 +1,121 @@
+ <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><img src="./img/Logo.png" alt="Logo" width="40"> TRANSPORT</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" data-bs-toggle="dropdown">Services</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Ground Transport</a></li>
+                <li><a class="dropdown-item" href="#">Warehousing</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-dark text-white text-center py-5">
+      <h1 class="display-5">Our Services</h1>
+      <p>Home // Our Services</p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="container py-5">
+      <div class="row text-center">
+        <!-- Repeat this column for each service -->
+        <div class="col-6 col-md-4 mb-5">
+          <img src="icon1.png" class="mb-3" width="60" alt="Service Icon">
+          <h6 class="fw-bold">Ground Transport</h6>
+          <p class="small">We service all industries including but not limited to the residential and commercial building industry, mining, oil, gas, and civil infrastructure.</p>
+        </div>
+        <!-- Add more services below using same column format -->
+        <!-- ... -->
+      </div>
+    </div>
+
+    <!-- Best Services Section -->
+    <div class="bg-light py-5">
+      <div class="container text-center">
+        <h3 class="fw-bold mb-4">Our Best Services</h3>
+        <div class="row g-4">
+          <!-- Service Card -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="img1.jpg" class="card-img-top" alt="Service Image">
+              <div class="card-body">
+                <h6 class="card-title fw-bold">Ground Transport</h6>
+                <p class="card-text small">We service all industries including but not limited to the residential and commercial building industry, mining, oil, gas, etc.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Repeat for more services -->
+          <!-- ... -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="bg-warning text-white py-5 text-center">
+      <h5 class="mb-4">Let us inform you about everything important directly.</h5>
+      <div class="d-flex justify-content-center">
+        <input type="email" class="form-control w-25 me-2" placeholder="Newsletter Email">
+        <button class="btn btn-light">Confirm</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <h6>TRANSPORT</h6>
+            <p class="small">Transportation is the center of the world. When it goes well, we don’t see it. When it goes wrong, it negatively colors our day.</p>
+            <div>
+              <a href="#" class="text-white me-2"><i class="fab fa-facebook"></i></a>
+              <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-white me-2"><i class="fab fa-linkedin"></i></a>
+              <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h6>Services</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#" class="text-white">Logistic</a></li>
+              <li><a href="#" class="text-white">Warehousing</a></li>
+              <li><a href="#" class="text-white">Ground Transport</a></li>
+              <li><a href="#" class="text-white">Packaging</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h6>Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#" class="text-white">Home</a></li>
+              <li><a href="#" class="text-white">About</a></li>
+              <li><a href="#" class="text-white">Gallery</a></li>
+              <li><a href="#" class="text-white">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h6>Find Us</h6>
+            <p class="small">
+              141 N Prospect Ave, NJ 07621<br>
+              info@transportingservices.com<br>
+              1800-2202-0909
+            </p>
+          </div>
+        </div>
+        <div class="text-center small mt-4">
+          © Copyright 2022. All Rights Reserved. <span class="text-warning">TRANSPORT</span>
+        </div>
+      </div>
+    </footer>
